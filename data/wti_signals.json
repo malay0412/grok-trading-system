@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-11-27T23:49:48Z",
-  "updated_london": "2026-11-27 23:49",
+  "updated_utc": "2026-11-30T20:53:47Z",
+  "updated_london": "2026-11-30 20:53",
   "symbol": "CL=F",
-  "last_close": 82.98,
-  "candle_start_utc": 1795802400,
-  "candle_close_time": "2026-11-27 18:15",
-  "status_line": "18:15 London · WTI 82.98 · sell-side · no trigger",
+  "last_close": 82.82,
+  "candle_start_utc": 1796070600,
+  "candle_close_time": "2026-11-30 20:45",
+  "status_line": "20:45 London · WTI 82.82 · sell-side · no trigger",
   "state": "neutral",
   "bias": "sell-side",
   "armed": {
@@ -14,7 +14,7 @@
     "bias_flip": true,
     "no_trade": true
   },
-  "last_processed_candle": 1795802400,
+  "last_processed_candle": 1796070600,
   "recent_signals": [
     {
       "type": "long",
