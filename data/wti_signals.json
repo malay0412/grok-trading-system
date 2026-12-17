@@ -1,21 +1,35 @@
 {
-  "updated_utc": "2026-12-17T19:32:56Z",
-  "updated_london": "2026-12-17 19:32",
+  "updated_utc": "2026-12-17T20:07:50Z",
+  "updated_london": "2026-12-17 20:07",
   "symbol": "CL=F",
-  "last_close": 80.9,
-  "candle_start_utc": 1797534900,
-  "candle_close_time": "2026-12-17 19:30",
-  "status_line": "19:30 London · WTI 80.90 · in no-trade zone · warning",
-  "state": "no-trade",
+  "last_close": 80.65,
+  "candle_start_utc": 1797536700,
+  "candle_close_time": "2026-12-17 20:00",
+  "status_line": "20:00 London · WTI 80.65 · SHORT trigger · close below 80.70",
+  "state": "short",
   "bias": "sell-side",
   "armed": {
-    "short": true,
+    "short": false,
     "long": true,
     "bias_flip": true,
-    "no_trade": false
+    "no_trade": true
   },
-  "last_processed_candle": 1797534900,
+  "last_processed_candle": 1797536700,
   "recent_signals": [
+    {
+      "type": "short",
+      "close": 80.65,
+      "candle_start_utc": 1797536700,
+      "candle_close_time": "2026-12-17 20:00",
+      "issued_at_utc": "2026-12-17T20:07:50Z",
+      "bias": "sell-side",
+      "entry": 80.7,
+      "stop": 82.5,
+      "target_1": 79.18,
+      "target_2": 78.0,
+      "break_even": 80.67,
+      "issue_url": "https://github.com/malay0412/grok-trading-system/issues/8"
+    },
     {
       "type": "no_trade",
       "close": 80.9,
