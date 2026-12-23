@@ -1,21 +1,30 @@
 {
-  "updated_utc": "2026-12-22T21:09:59Z",
-  "updated_london": "2026-12-22 21:09",
+  "updated_utc": "2026-12-23T15:33:42Z",
+  "updated_london": "2026-12-23 15:33",
   "symbol": "CL=F",
-  "last_close": 84.42,
-  "candle_start_utc": 1797972300,
-  "candle_close_time": "2026-12-22 21:00",
-  "status_line": "21:00 London · WTI 84.42 · above long level · already signalled",
-  "state": "long",
-  "bias": "neutral/long",
+  "last_close": 80.9,
+  "candle_start_utc": 1798038900,
+  "candle_close_time": "2026-12-23 15:30",
+  "status_line": "15:30 London · WTI 80.90 · in no-trade zone · warning",
+  "state": "no-trade",
+  "bias": "sell-side",
   "armed": {
     "short": true,
-    "long": false,
-    "bias_flip": false,
-    "no_trade": true
+    "long": true,
+    "bias_flip": true,
+    "no_trade": false
   },
-  "last_processed_candle": 1797972300,
+  "last_processed_candle": 1798038900,
   "recent_signals": [
+    {
+      "type": "no_trade",
+      "close": 80.9,
+      "candle_start_utc": 1798038900,
+      "candle_close_time": "2026-12-23 15:30",
+      "issued_at_utc": "2026-12-23T15:33:42Z",
+      "bias": "sell-side",
+      "issue_url": "https://github.com/malay0412/grok-trading-system/issues/11"
+    },
     {
       "type": "long",
       "close": 84.31,
